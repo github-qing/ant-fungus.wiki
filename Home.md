@@ -26,10 +26,19 @@ Welcome to the ant-fungus wiki!
 5. [地球历史](https://zh.wikipedia.org/wiki/%E5%9C%B0%E7%90%83%E6%AD%B7%E5%8F%B2)
 
 
+6. four castes being present in established colonies - minims (or "garden ants"), minors, mediae, and majors. Majors are also known as soldiers or dinergates.Like Atta, Acromyrmex societies are based on an ant-fungus mutualism, and different species use different species of fungus, but all of the fungi the ants use are members of the genus Leucocoprinus.
+ Leafcutter ants are sensitive enough to adapt to the fungus' reaction to different plant material, apparently detecting chemical signals from it. If a particular type of leaf is toxic to the fungus, the colony will no longer collect it. The fungus needs the ants to stay alive, and the larvae need the fungus to stay alive.[3]
 
-
+Waste management[edit]
+Leafcutter ants have very specific roles for taking care of the fungal garden and dumping the refuse. Waste management is a key role for each colony's longevity. The necrotrophic parasite Escovopsis of the fungal cultivar threatens the ants' food source, and is a constant danger to the ants. The waste transporters and waste-heap workers are the older, more dispensable ants, ensuring the healthier and younger leafcutter ants can work on the fungal garden. Waste transporters take the waste, which consists of used substrate and discarded fungus, to the waste heap. Once dropped off at the refuse dump, heap workers organise the waste and constantly shuffle it around to aid decomposition.
   
 
+Atta exhibits a high degree of polymorphism, with four castes being present in established colonies: minims (or 'garden ants'), minors, mediae, and majors (also called soldiers or dinergates).[citation needed]
+
+
+Workers of A. colombica cutting all the leaves from a young tree
+The high degree of polymorphism in this genus is also suggestive of its high degree of advancement. Every caste has a specific function, and some remarkably advanced phenomena have been observed in Atta species. An example of such is the behaviour of the minim ants, which climb on the cut sections of leaf while they are carried back to the nest by the media workers to protect the latter from a particular species of phorid fly that parasitises the leaf-carrying caste. While hitchhiking, the minims also work to decontaminate the fragment before it arrives at the nest, and feed on the sap of the leaf.[3] That the minims behave in this way demonstrates the highly derived character of the species.
 
 ## 专有名词
+> The fungus-growing ants (tribe Attini) comprise all the known fungus-growing ant species participating in ant-fungus mutualism. Leafcutter ants, including Atta and Acromyrmex, make up two of the genera.[2]
 
